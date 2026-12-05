@@ -15,7 +15,6 @@ A student-led static advocacy website promoting **voter education**, **youth emp
 [Explore Pages](#-explore-pages) •
 [Architecture](#-site-architecture) •
 [Folder Structure](#-folder-structure) •
-[Run Locally](#-run-locally) •
 [Team](#-meet-the-team) •
 [Contact](#-connect-with-us)
 
