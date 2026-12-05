@@ -12,12 +12,6 @@ A student-led static advocacy website promoting **voter education**, **youth emp
 [![CSS3](https://img.shields.io/badge/CSS3-49.6%25-1572B6?style=for-the-badge&logo=css3&logoColor=white)](css/index.css)
 [![Zero Frameworks](https://img.shields.io/badge/Stack-Pure%20Static%20Web-2ECC71?style=for-the-badge)](#tech-stack)
 
-[Explore Pages](#-explore-pages) •
-[Architecture](#-site-architecture) •
-[Folder Structure](#-folder-structure) •
-[Team](#-meet-the-team) •
-[Contact](#-connect-with-us)
-
 </div>
 
 ---
