@@ -23,11 +23,6 @@ A student-led static advocacy website promoting **voter education**, **youth emp
 
 ---
 
-> [!NOTE]
-> **Root Entry Point:** Visiting the root [`index.html`](index.html) automatically redirects to [`pages/index.html`](pages/index.html) so GitHub Pages and static web servers resolve `/` seamlessly while keeping all full HTML pages organized inside `pages/`.
-
----
-
 ## 🌐 Site Architecture
 
 ```mermaid
