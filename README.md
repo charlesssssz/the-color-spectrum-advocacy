@@ -159,58 +159,6 @@ the-color-spectrum-advocacy/
 
 ---
 
-## 🚀 Run Locally
-
-> [!TIP]
-> Because this is a pure static website, you don't need to install any dependencies (`npm install` is not required).
-
-<details>
-<summary><strong>Option 1: Node.js</strong></summary>
-
-```bash
-git clone https://github.com/charlesssssz/the-color-spectrum-advocacy.git
-cd the-color-spectrum-advocacy
-npx serve .
-```
-
-</details>
-
-<details>
-<summary><strong>Option 2: Python</strong></summary>
-
-```bash
-git clone https://github.com/charlesssssz/the-color-spectrum-advocacy.git
-cd the-color-spectrum-advocacy
-python -m http.server 8000
-```
-
-Then open `http://localhost:8000` in your browser.
-
-</details>
-
-<details>
-<summary><strong>Option 3: VS Code Live Server</strong></summary>
-
-1. Open the repository folder in VS Code.
-2. Install the **Live Server** extension.
-3. Right-click `index.html` (or `pages/index.html`) and choose **Open with Live Server**.
-
-</details>
-
----
-
-## ✅ Project Roadmap & Status
-
-- [x] Separate HTML pages into [`pages/`](pages/) and extract page stylesheets into [`css/`](css/)
-- [x] Organize logos, profile photos, icons, and content images under [`assets/`](assets/)
-- [x] Standardize lowercase, hyphenated filenames across pages and assets
-- [x] Repair broken relative links, missing image extensions, and unclosed tags
-- [x] Configure root [`index.html`](index.html) redirect to [`pages/index.html`](pages/index.html)
-- [ ] Hook up [`pages/join-us.html`](pages/join-us.html) & newsletter forms to a static form handler (e.g., Formspree / Google Forms)
-- [ ] Review and optionally prune archived files in `assets/other/`, [`css/style.css`](css/style.css), and [`data/argv.json`](data/argv.json)
-
----
-
 ## 👥 Meet the Team
 
 | Developer | Role | Focus Area |
