@@ -12,19 +12,7 @@ A student-led static advocacy website promoting **voter education**, **youth emp
 [![CSS3](https://img.shields.io/badge/CSS3-49.6%25-1572B6?style=for-the-badge&logo=css3&logoColor=white)](css/index.css)
 [![Zero Frameworks](https://img.shields.io/badge/Stack-Pure%20Static%20Web-2ECC71?style=for-the-badge)](#tech-stack)
 
-[Explore Pages](#-explore-pages) •
-[Architecture](#-site-architecture) •
-[Folder Structure](#-folder-structure) •
-[Run Locally](#-run-locally) •
-[Team](#-meet-the-team) •
-[Contact](#-connect-with-us)
-
 </div>
-
----
-
-> [!NOTE]
-> **Root Entry Point:** Visiting the root [`index.html`](index.html) automatically redirects to [`pages/index.html`](pages/index.html) so GitHub Pages and static web servers resolve `/` seamlessly while keeping all full HTML pages organized inside `pages/`.
 
 ---
 
@@ -161,58 +149,6 @@ the-color-spectrum-advocacy/
 | **Styling** | Pure CSS3 (Custom Properties, Grid, Flexbox, Keyframe Animations, Media Queries) |
 | **Typography & Icons** | Google Fonts (`Poppins`) & Font Awesome `6.4.0` CDN |
 | **Hosting** | Static site compatible with GitHub Pages (no build step, no backend) |
-
----
-
-## 🚀 Run Locally
-
-> [!TIP]
-> Because this is a pure static website, you don't need to install any dependencies (`npm install` is not required).
-
-<details>
-<summary><strong>Option 1: Node.js</strong></summary>
-
-```bash
-git clone https://github.com/charlesssssz/the-color-spectrum-advocacy.git
-cd the-color-spectrum-advocacy
-npx serve .
-```
-
-</details>
-
-<details>
-<summary><strong>Option 2: Python</strong></summary>
-
-```bash
-git clone https://github.com/charlesssssz/the-color-spectrum-advocacy.git
-cd the-color-spectrum-advocacy
-python -m http.server 8000
-```
-
-Then open `http://localhost:8000` in your browser.
-
-</details>
-
-<details>
-<summary><strong>Option 3: VS Code Live Server</strong></summary>
-
-1. Open the repository folder in VS Code.
-2. Install the **Live Server** extension.
-3. Right-click `index.html` (or `pages/index.html`) and choose **Open with Live Server**.
-
-</details>
-
----
-
-## ✅ Project Roadmap & Status
-
-- [x] Separate HTML pages into [`pages/`](pages/) and extract page stylesheets into [`css/`](css/)
-- [x] Organize logos, profile photos, icons, and content images under [`assets/`](assets/)
-- [x] Standardize lowercase, hyphenated filenames across pages and assets
-- [x] Repair broken relative links, missing image extensions, and unclosed tags
-- [x] Configure root [`index.html`](index.html) redirect to [`pages/index.html`](pages/index.html)
-- [ ] Hook up [`pages/join-us.html`](pages/join-us.html) & newsletter forms to a static form handler (e.g., Formspree / Google Forms)
-- [ ] Review and optionally prune archived files in `assets/other/`, [`css/style.css`](css/style.css), and [`data/argv.json`](data/argv.json)
 
 ---
 
