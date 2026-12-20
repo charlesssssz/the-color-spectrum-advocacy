@@ -5,7 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>The Color Spectrum: Empowering the Youth to Light the Way</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/shared.css">
     <link rel="stylesheet" href="../css/youth-empowerment.css">
+    <link rel="stylesheet" href="../css/navigation.css">
+    <link rel="stylesheet" href="../css/page-headers.css">
 </head>
 <body>
 
@@ -36,7 +39,7 @@
             <ul>
                 <li><a href="index.html" class="nav-link">Home</a></li> 
                 <li><a href="about-us.html" class="nav-link">About Us</a></li>
-                <li><a href="youth-empowerment.html" class="nav-link current-page">Empowerment</a></li>
+                <li><a href="youth-empowerment.html" class="nav-link current-page" aria-current="page">Empowerment</a></li>
                 <li><a href="voters-education.html" class="nav-link">Education</a></li>
                 <li><a href="join-us.html" class="nav-link">Join Us</a></li>
             </ul>
@@ -46,26 +49,41 @@
             <a href="tel:+639272524247" class="phone-link"><i class="fas fa-phone"></i> +63 927 252 4247</a>
             <a href="join-us.html" class="btn btn-primary get-quote-btn">Get Involved</a>
             <button class="search-btn" aria-label="Search website"><i class="fas fa-search"></i></button>
+            <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
         </div>
     </header>
-    <div class="rainbow-line"></div>
+    <div class="search-overlay" aria-hidden="true">
+        <button class="search-close" aria-label="Close search"><i class="fas fa-times"></i></button>
+        <div class="search-box">
+            <label for="site-search">Search The Color Spectrum</label>
+            <div class="search-input-wrap">
+                <i class="fas fa-search"></i>
+                <input id="site-search" type="search" placeholder="Try “voter education” or “join us”" autocomplete="off">
+            </div>
+            <div class="search-results" aria-live="polite"></div>
+        </div>
+    </div>
     
     <section class="section-padding hero-intro">
         <div class="container text-center">
             <p class="section-label">The Color Spectrum: Empowering the Youth to Light the Way</p>
             <h1 class="main-heading">
-                <span class=>Empowering</span> the Filipino Youth <br>
-                to Lead Transformative Change                
+                <span class="text-highlight">Empowering</span> the Filipino Youth
+                <br class="hero-title-break">
+                to Lead Transformative Change
             </h1>
             <p class="hero-subtext">
                 We nurture a new generation of Filipino changemakers—equipping the youth with the courage, capacity, and leadership to uplift communities and transform the nation.
             </p>
+        </div>
     </section>
     
     <div class="two-column-info">
         
         <section class="info-text-section">
-            <h1>💡 THE PHILIPPINE YOUTH ADVANTAGE</h1>
+            <h1>THE PHILIPPINE YOUTH ADVANTAGE</h1>
             <p>
                 The Philippines is home to a vibrant and dynamic youth population whose creativity, energy, and perspectives play a vital role in shaping the country’s future. This emerging generation holds significant potential to lead social progress, spark innovation, and promote inclusive development.
                 <br><br>
@@ -81,7 +99,7 @@
         </section>
         
         <section class="info-governance-section">
-            <h2 class="section-title">🔥 DEFINING YOUTH EMPOWERMENT</h2>
+            <h2 class="section-title">DEFINING YOUTH EMPOWERMENT</h2>
             <p class="section-text">
                 Youth empowerment is the process of providing young people with the skills, opportunities, resources, and voice needed to participate meaningfully in decisions that affect their lives and communities.
                 <br><br>
@@ -101,7 +119,7 @@
     <hr class="section-divider">
     
 <section class="pillars-section">
-    <h2 class="section-heading">🌈 THE FIVE PILLARS OF YOUTH EMPOWERMENT</h2>
+    <h2 class="section-heading">THE FIVE PILLARS OF YOUTH EMPOWERMENT</h2>
     <p class="section-description">
         Our approach is guided by both global and local youth development frameworks, focusing on the
         systems and conditions needed to empower every young Filipino to lead and succeed.
@@ -110,7 +128,7 @@
     <div class="pillars-container">
 
         <div class="pillar-card pillar-red">
-            <img src="../assets/icons/access.jfif" alt="Access Icon" class="pillar-icon">
+            <i class="fas fa-graduation-cap pillar-icon" aria-hidden="true"></i>
             <h3>1. Access and Opportunity</h3>
             <p>
                 Expanding equitable access to quality education, decent employment pathways, and
@@ -119,7 +137,7 @@
         </div>
 
         <div class="pillar-card pillar-yellow">
-            <img src="../assets/icons/voice.jfif" alt="Voice Icon" class="pillar-icon">
+            <i class="fas fa-bullhorn pillar-icon" aria-hidden="true"></i>
             <h3>2. Voice and Participation</h3>
             <p>
                 Strengthening youth engagement in policy-making, local governance, and national development
@@ -128,7 +146,7 @@
         </div>
 
         <div class="pillar-card pillar-green">
-            <img src="../assets/icons/skill-development.jfif" alt="Skills Icon" class="pillar-icon">
+            <i class="fas fa-lightbulb pillar-icon" aria-hidden="true"></i>
             <h3>3. Skill Development</h3>
             <p>
                 Building critical thinking, technical expertise, civic literacy, and ethical leadership to help
@@ -137,7 +155,7 @@
         </div>
         
         <div class="pillar-card pillar-blue">
-            <img src="../assets/icons/safety.jfif" alt="Safety Icon" class="pillar-icon">
+            <i class="fas fa-shield-alt pillar-icon" aria-hidden="true"></i>
             <h3>4. Safety and Well-being</h3>
             <p>
                 Promoting policies and environments that protect young people, support mental health, and
@@ -146,7 +164,7 @@
         </div>
         
         <div class="pillar-card pillar-violet">
-            <img src="../assets/icons/community-involvement.jfif" alt="Ownership Icon" class="pillar-icon">
+            <i class="fas fa-users pillar-icon" aria-hidden="true"></i>
             <h3>5. Ownership and Responsibility</h3>
             <p>
                 Fostering accountability, community involvement, and a strong sense of responsibility for
@@ -160,7 +178,7 @@
 <hr class="section-divider">
     
 <section class="programs-section">
-    <h2 class="section-heading">🛠️ OUR CORE EMPOWERMENT PROGRAMS</h2>
+    <h2 class="section-heading">OUR CORE EMPOWERMENT PROGRAMS</h2>
     <p class="section-description">
         We work through three strategic program pillars designed to develop active citizens, informed voters,
         and youth leaders who can influence meaningful policy change.
@@ -169,7 +187,7 @@
     <div class="programs-container">
 
         <div class="program-card">
-            <img src="../assets/icons/ballot-box.jfif" alt="Civic Education Icon" class="program-icon">
+            <i class="fas fa-book-open program-icon" aria-hidden="true"></i>
             <h3>Civic & Voter Education</h3>
             <p>
                 We deliver online and in-person programs that strengthen informed political participation,
@@ -178,7 +196,7 @@
         </div>
 
         <div class="program-card">
-            <img src="../assets/icons/policy.jfif" alt="Policy Advocacy Icon" class="program-icon">
+            <i class="fas fa-balance-scale program-icon" aria-hidden="true"></i>
             <h3>Policy Advocacy & Action</h3>
             <p>
                 We empower youth advocates to engage in grassroots lobbying and policy conversations on 
@@ -187,7 +205,7 @@
         </div>
 
         <div class="program-card">
-            <img src="../assets/icons/mentorship.jfif" alt="Leadership Icon" class="program-icon">
+            <i class="fas fa-user-tie program-icon" aria-hidden="true"></i>
             <h3>Leadership & Skills Mentoring</h3>
             <p>
                 We provide training and mentorship that strengthen ethical leadership, policy research skills,
@@ -201,7 +219,7 @@
     <hr class="section-divider">
     
     <section class="flow-section">
-        <h2 class="section-heading">🌐 THE YOUTH EMPOWERMENT ECOSYSTEM</h2>
+        <h2 class="section-heading">THE YOUTH EMPOWERMENT ECOSYSTEM</h2>
         <p class="section-description">
             Effective youth empowerment thrives through coordinated efforts across all sectors, guided by strong legal frameworks 
             and supported by communities, institutions, and the private sector.
@@ -211,7 +229,7 @@
             
             <div class="flow-step">
                 <div class="flow-icon-wrapper step-red">
-                    <img src="../assets/icons/law.jfif" alt="Legal Framework Icon" class="flow-icon">
+                    <i class="fas fa-landmark flow-icon" aria-hidden="true"></i>
                 </div>
                 <h3 class="flow-title">1. Legal Framework & Policy</h3>
                 <p>
@@ -225,7 +243,7 @@
     
             <div class="flow-step">
                 <div class="flow-icon-wrapper step-yellow">
-                    <img src="../assets/icons/ngo.jfif" alt="Civil Society Icon" class="flow-icon">
+                    <i class="fas fa-handshake flow-icon" aria-hidden="true"></i>
                 </div>
                 <h3 class="flow-title">2. Civil Society & Community Organizations</h3>
                 <p>
@@ -239,7 +257,7 @@
     
             <div class="flow-step">
                 <div class="flow-icon-wrapper step-blue">
-                    <img src="../assets/icons/business.jfif" alt="Private Sector Icon" class="flow-icon">
+                    <i class="fas fa-building flow-icon" aria-hidden="true"></i>
                 </div>
                 <h3 class="flow-title">3. Private Sector Partnerships</h3>
                 <p>
@@ -257,7 +275,7 @@
     <section class="YouthOrg section-padding">
         <div class="container text-center">
     
-            <h2 class="section-heading">🏛️ NOTABLE YOUTH ORGANIZATIONS IN THE PHILIPPINES</h2> 
+            <h2 class="section-heading">NOTABLE YOUTH ORGANIZATIONS IN THE PHILIPPINES</h2>
     
             <div class="youthcontainer">
     
@@ -286,7 +304,7 @@
     <section class="YouthLead section-padding">
         <div class="container text-center">
     
-            <h2 class="section-heading">⭐ NOTABLE YOUTH LEADERS IN THE PHILIPPINES</h2> 
+            <h2 class="section-heading">NOTABLE YOUTH LEADERS IN THE PHILIPPINES</h2>
     
             <div class="youthleadcontainer">
     
@@ -314,7 +332,7 @@
     <hr class="section-divider">
     
     <section class="empower-section">
-        <h2 class="section-heading">🌟 YOUTH LEADING THE WAY (PH ADVOCACY)</h2>
+        <h2 class="section-heading">YOUTH LEADING THE WAY (PH ADVOCACY)</h2>
         <p class="section-description">Filipino youth are already driving national conversations and mobilizing for systemic change.</p>
     
         <div class="empower-container">
@@ -342,7 +360,7 @@
     <hr class="section-divider">
     
     <section class="accordion-section">
-        <h2 class="section-heading">🛑 CRITICAL CHALLENGES FACING FILIPINO YOUTH</h2>
+        <h2 class="section-heading">CRITICAL CHALLENGES FACING FILIPINO YOUTH</h2>
         <p class="section-description">True empowerment requires confronting the systemic barriers that disproportionately affect young Filipinos, especially those in marginalized sectors.</p>
     
         <div class="accordion-container">
@@ -428,17 +446,17 @@
                 <h3>Quick Links</h3>
                 <a href="index.html">Home</a>
                 <a href="about-us.html">About Us</a>
-                <a href="#">Resources</a>
+                <a href="voters-education.html">Resources</a>
                 <a href="join-us.html">Get Involved</a>
-                <a href="#">Privacy Policy</a>
+                <a href="about-us.html#values">Our Values</a>
             </div>
             <div class="footer-column services">
                 <h3>What We Offer</h3>
-                <a href="#">Voter Education</a>
-                <a href="#">Youth Empowerment</a>
-                <a href="#">Civic Engagement</a>
-                <a href="#">Leadership Mentoring</a>
-                <a href="#">Community Action</a>
+                <a href="voters-education.html">Voter Education</a>
+                <a href="youth-empowerment.html">Youth Empowerment</a>
+                <a href="join-us.html">Civic Engagement</a>
+                <a href="youth-empowerment.html">Leadership Mentoring</a>
+                <a href="join-us.html">Community Action</a>
             </div>
                 <div class="footer-column contact-info">
                     <h3>Contact Us</h3>
@@ -446,12 +464,12 @@
                     <p>Phone: <a href="tel:+639272524247">+63 927 252 4247</a></p>
                     <p>Address: Batangas City, Philippines</p>
                 </div>
-                
-            </div>
         </div>
         <div class="footer-bottom">
             <p>&copy; 2025 The Color Spectrum: Empowering the Youth to Light the Way. All Rights Reserved. </p>
         </div>
     </footer>
+    <button class="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+    <script src="../js/main.js" defer></script>
 </body>
 </html>

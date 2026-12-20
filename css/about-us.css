@@ -8,7 +8,6 @@
     --color-text-light: #E0E0E0;    
     --color-text-dim: #A0A0A0;      
     --color-white: #FFFFFF;        
-    --spacing-section: 80px;
 }
 
 * {
@@ -54,11 +53,7 @@ h2 {
 .container {
     max-width: 1200px;
     margin: 0 auto;
-    padding: 0 20px;
-}
-
-.section-padding {
-    padding: var(--spacing-section) 0;
+    padding: 0 24px;
 }
 
 .text-center {
@@ -214,28 +209,18 @@ h2 {
     font-size: 1.2rem;
 }
 
-.rainbow-line {
-    height: 8px;
-    background: linear-gradient(to right,
-        #ff4e4e, #ffa935, #fff352,
-        #4cd37d, #47b0ff, #7b6dff, #d56dff);
-    position: sticky;
-    top: 80px;
-    z-index: 999;
-    
-}
 
 .hero-intro {
-    padding: 100px 0;
+    padding: clamp(56px, 8vw, 100px) 0;
 }
 .main-heading {
-    font-size: 3.8rem;
+    font-size: clamp(2rem, 5vw, 3.8rem);
     font-weight: 900;
     color: var(--color-white);
     margin-bottom: 20px;
 }
 .hero-subtext {
-    font-size: 1.3rem;
+    font-size: clamp(1rem, 1.6vw, 1.3rem);
     color: var(--color-text-dim);
     max-width: 850px;
     margin: 0 auto 50px;
@@ -245,16 +230,16 @@ h2 {
 }
 
 .hero-intro {
-    padding: 100px 0;
+    padding: clamp(56px, 8vw, 100px) 0;
 }
 .main-heading {
-    font-size: 3.8rem;
+    font-size: clamp(2rem, 5vw, 3.8rem);
     font-weight: 900;
     color: var(--color-white);
     margin-bottom: 20px;
 }
 .hero-subtext {
-    font-size: 1.3rem;
+    font-size: clamp(1rem, 1.6vw, 1.3rem);
     color: var(--color-text-dim);
     max-width: 850px;
     margin: 0 auto 50px;
@@ -264,42 +249,45 @@ h2 {
 }
 
 .about-cards-section {
-    width: 90%;
-    max-width: 1100px;
-    margin: 60px auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(16px, 2vw, 24px);
+    width: 92%;
+    max-width: 1160px;
+    margin: clamp(36px, 5vw, 60px) auto;
 }
 
 .about-card {
     background-color: var(--color-medium);
-    padding: 35px 25px;
-    border-radius: 16px;
+    min-width: 0;
+    padding: clamp(22px, 2.4vw, 30px) 20px;
+    border-radius: 14px;
     text-align: center;
     box-shadow: 0 6px 20px rgba(0,0,0,0.1);
-    margin-bottom: 40px;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .about-card:hover {
-    transform: translateY(-8px);
+    transform: translateY(-4px);
     box-shadow: 0 12px 28px rgba(0,0,0,0.15);
 }
 
 .about-icon {
-    font-size: 3rem;
+    font-size: clamp(2rem, 2.5vw, 2.25rem);
     color: #2c7be5;
-    margin-bottom: 15px;
+    margin-bottom: 10px;
 }
 
 .about-card h2 {
-    font-size: 1.8rem;
+    font-size: clamp(1.25rem, 1.5vw, 1.5rem);
     color: var(--color-white);
-    margin-bottom: 15px;
+    margin-bottom: 10px;
 }
 
 .about-card p {
-    font-size: 1rem;
+    font-size: 0.95rem;
     color: var(--color-white);
-    line-height: 1.7;
+    line-height: 1.6;
 }
 
 .values-section {
@@ -444,125 +432,22 @@ h2 {
 }
 
 @media (max-width: 600px) {
-    .hero-about h1 {
-        font-size: 2.2rem;
+    .hero-intro .main-heading {
+        font-size: clamp(2rem, 7vw, 2.5rem);
     }
-    .hero-about p {
-        font-size: 1.1rem;
+    .hero-intro .hero-subtext {
+        font-size: 1rem;
+        margin-bottom: 30px;
     }
     .section-title {
         font-size: 1.8rem;
     }
     .about-card h2 {
-        font-size: 1.4rem;
+        font-size: 1.3rem;
     }
     .team-title {
         font-size: 2rem;
     }
-}
-
-.newsletter-strip {
-    background-color: var(--color-blue-primary);
-    padding: 30px 0;
-}
-
-.newsletter-content {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    color: var(--color-dark);
-}
-
-.newsletter-content i {
-    font-size: 2rem;
-    margin-right: 20px;
-}
-
-.newsletter-content h3 {
-    color: var(--color-dark);
-    margin: 0;
-    flex-grow: 1;
-}
-
-.newsletter-form {
-    display: flex;
-    max-width: 400px;
-}
-
-.newsletter-form input[type="email"] {
-    padding: 10px 15px;
-    border: none;
-    border-radius: 50px 0 0 50px;
-    flex-grow: 1;
-}
-
-.newsletter-form button {
-    border-radius: 0 50px 50px 0;
-    padding: 10px 20px;
-    background-color: var(--color-dark);
-    color: var(--color-white);
-}
-
-.main-footer {
-    background-color: var(--color-medium);
-    padding-top: 50px;
-}
-
-.footer-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 30px;
-    padding-bottom: 40px;
-}
-
-.footer-column h3 {
-    font-size: 1.2rem;
-    margin-bottom: 20px;
-    color: var(--color-white);
-}
-
-.footer-column a, .footer-column p {
-    display: block;
-    color: var(--color-text-dim);
-    margin-bottom: 10px;
-}
-
-.footer-column a:hover {
-    color: var(--color-green-light);
-}
-
-.footer-logo {
-    display: flex;
-    align-items: center;
-}
-
-.footer-logo img {
-    border-radius: 50%;
-    margin-right: 10px;
-}
-
-.site-title-footer {
-    font-size: 1.2rem;
-    font-weight: 600;
-    color: var(--color-white);
-    margin-left: 10px;
-}
-
-.footer-social-icons a {
-    display: inline-block;
-    font-size: 1.2rem;
-    margin-right: 15px;
-    color: var(--color-text-dim);
-}
-
-.footer-bottom {
-    border-top: 1px solid rgba(255, 255, 255, 0.05);
-    padding: 20px 0;
-    text-align: center;
-}V 
-.footer-bottom p {
-    color: var(--color-text-dim);
-    font-size: 0.85rem;
 }
 
 .bubble {
@@ -574,6 +459,17 @@ h2 {
 }
 
 @media (max-width: 992px) {
+    .about-cards-section {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .about-card:last-child {
+        grid-column: 1 / -1;
+        width: calc(50% - 9px);
+        justify-self: center;
+    }
+
     .main-header {
         flex-wrap: wrap;
     }
@@ -590,17 +486,35 @@ h2 {
         width: 100%;
         margin-top: 20px;
     }
-    .footer-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-    .newsletter-content {
-        flex-direction: column;
-        text-align: center;
-        gap: 15px;
-    }
 }
 
 @media (max-width: 600px) {
+    .about-cards-section {
+        grid-template-columns: 1fr;
+        gap: 14px;
+        width: calc(100% - 32px);
+        margin: 32px auto;
+    }
+
+    .about-card {
+        padding: 22px 18px;
+    }
+
+    .about-card:last-child {
+        grid-column: auto;
+        width: auto;
+    }
+
+    .about-icon {
+        font-size: 2rem;
+        margin-bottom: 8px;
+    }
+
+    .about-card p {
+        font-size: 0.92rem;
+        line-height: 1.55;
+    }
+
     .hero-content {
         text-align: center;
     }
@@ -608,9 +522,6 @@ h2 {
         font-size: 3rem;
     }
     .cards-grid, .blog-articles-grid, .donation-cards-grid {
-        grid-template-columns: 1fr;
-    }
-    .footer-grid {
         grid-template-columns: 1fr;
     }
 }

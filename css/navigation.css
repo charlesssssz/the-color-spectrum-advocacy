@@ -1,0 +1,225 @@
+.top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 8px clamp(16px, 2vw, 28px);
+}
+
+.top-bar .contact-info,
+.top-bar .follow-us {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 0;
+}
+
+.main-header {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center;
+    gap: clamp(14px, 2vw, 28px);
+    padding: 10px clamp(16px, 2vw, 28px);
+}
+
+.main-header::after {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    height: 5px;
+    background: linear-gradient(
+        to right,
+        #ff4e4e,
+        #ffa935,
+        #fff352,
+        #4cd37d,
+        #47b0ff,
+        #7b6dff,
+        #d56dff
+    );
+    content: "";
+    pointer-events: none;
+}
+
+.logo {
+    grid-column: 1;
+    grid-row: 1;
+    gap: 10px;
+}
+
+.logo img {
+    width: 48px;
+    height: 48px;
+    margin: 0;
+}
+
+.main-nav {
+    display: block;
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: center;
+    width: max-content;
+    max-width: 100%;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+.main-nav ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(14px, 1.5vw, 24px);
+    list-style: none;
+}
+
+.main-nav li {
+    min-width: 0;
+    margin: 0;
+}
+
+.main-nav .nav-link {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 44px;
+    padding: 8px clamp(4px, 0.8vw, 12px);
+    text-align: center;
+    white-space: nowrap;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    grid-column: 3;
+    grid-row: 1;
+    justify-self: end;
+    gap: 12px;
+}
+
+.header-actions .phone-link {
+    margin: 0;
+}
+
+.header-actions .get-quote-btn {
+    width: auto;
+    white-space: nowrap;
+}
+
+.header-actions .search-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    margin: 0;
+}
+
+.menu-toggle {
+    display: none;
+}
+
+@media (max-width: 992px) {
+    .main-header {
+        grid-template-columns: minmax(0, 1fr) auto;
+        gap: 10px 16px;
+    }
+
+    .header-actions {
+        grid-column: 2;
+        grid-row: 1;
+    }
+
+    .header-actions .phone-link {
+        display: none;
+    }
+
+    .menu-toggle {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        flex: 0 0 42px;
+        width: 42px;
+        height: 42px;
+    }
+
+    .main-nav,
+    .main-nav:not(.open) {
+        display: none;
+        grid-column: 1 / -1;
+        grid-row: 2;
+        width: 100%;
+        margin: 0;
+        padding: 12px 0 0;
+        border-top: 1px solid var(--border-subtle);
+    }
+
+    .main-nav.open {
+        display: block;
+    }
+
+    .main-nav ul {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 6px 12px;
+    }
+
+    .main-nav .nav-link {
+        justify-content: flex-start;
+        min-height: 48px;
+        padding: 12px 14px;
+        border-radius: 8px;
+        white-space: normal;
+    }
+
+    .main-nav .nav-link:hover,
+    .main-nav .nav-link:focus-visible,
+    .main-nav .nav-link.current-page {
+        background-color: rgba(255, 255, 255, 0.06);
+    }
+
+}
+
+@media (max-width: 600px) {
+    .top-bar {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .top-bar .contact-info,
+    .top-bar .follow-us {
+        justify-content: center;
+    }
+
+    .main-header {
+        padding: 10px 14px;
+    }
+
+    .logo img {
+        width: 42px;
+        height: 42px;
+    }
+
+    .main-nav ul {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 6px;
+    }
+
+    .header-actions {
+        gap: 8px;
+    }
+
+    .header-actions .get-quote-btn {
+        padding: 9px 14px;
+        font-size: 0.85rem;
+    }
+}
+
+@media (max-width: 380px) {
+    .header-actions .get-quote-btn {
+        display: none;
+    }
+}

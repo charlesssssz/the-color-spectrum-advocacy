@@ -278,21 +278,104 @@ h2 {
     padding: 6px;
 }
 
-.rainbow-line {
-    height: 6px;
-    background: linear-gradient(
-        to right,
-        #ff4e4e,
-        #ffa935,
-        #fff352,
-        #4cd37d,
-        #47b0ff,
-        #7b6dff,
-        #d56dff
-    );
-    position: sticky;
-    top: 80px;
-    z-index: 999;
+.menu-toggle {
+    display: none;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    border: 1px solid var(--border-accent);
+    background: var(--color-medium);
+    color: var(--color-white);
+    cursor: pointer;
+}
+
+.search-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    display: grid;
+    place-items: start center;
+    padding-top: 15vh;
+    background: rgba(13, 19, 33, 0.92);
+    backdrop-filter: blur(10px);
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.25s ease;
+}
+
+.search-overlay.open {
+    opacity: 1;
+    visibility: visible;
+}
+
+.search-close {
+    position: absolute;
+    top: 24px;
+    right: 24px;
+    width: 44px;
+    height: 44px;
+    border: 1px solid var(--border-accent);
+    border-radius: 50%;
+    background: var(--color-medium);
+    color: var(--color-white);
+    cursor: pointer;
+}
+
+.search-box {
+    width: min(680px, calc(100% - 32px));
+}
+
+.search-box label {
+    display: block;
+    margin-bottom: 14px;
+    color: var(--color-white);
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.search-input-wrap {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 18px;
+    border: 1px solid var(--border-accent);
+    border-radius: var(--radius-lg);
+    background: var(--color-medium);
+}
+
+.search-input-wrap i {
+    color: var(--color-blue-light);
+}
+
+.search-input-wrap input {
+    width: 100%;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    color: var(--color-white);
+    font: inherit;
+    padding: 16px 0;
+}
+
+.search-results {
+    display: grid;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.search-results a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 16px;
+    border-radius: var(--radius-md);
+    background: rgba(29, 42, 66, 0.95);
+    color: var(--color-white);
+}
+
+.search-results a:hover {
+    background: var(--color-blue-primary);
+    color: var(--color-dark);
 }
 
 /* ------------------------------------------------------------------- */
@@ -331,7 +414,8 @@ h2 {
     gap: 14px;
 }
 
-.accordion-item {
+.accordion-item,
+.challenge-accordion {
     background-color: var(--color-medium);
     border: 1px solid var(--border-subtle);
     border-left: 4px solid var(--color-blue-primary);
@@ -340,18 +424,21 @@ h2 {
     transition: border-color 0.25s ease, box-shadow 0.25s ease;
 }
 
-.accordion-item:hover {
+.accordion-item:hover,
+.challenge-accordion:hover {
     border-color: var(--border-accent);
     border-left-color: var(--color-blue-light);
 }
 
-.accordion-item[open] {
+.accordion-item[open],
+.challenge-accordion[open] {
     border-color: rgba(52, 152, 219, 0.45);
     border-left-color: var(--color-blue-light);
     box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28);
 }
 
-.accordion-item summary {
+.accordion-item summary,
+.challenge-accordion summary {
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -366,15 +453,18 @@ h2 {
     transition: background-color 0.2s ease;
 }
 
-.accordion-item summary::-webkit-details-marker {
+.accordion-item summary::-webkit-details-marker,
+.challenge-accordion summary::-webkit-details-marker {
     display: none;
 }
 
-.accordion-item summary:hover {
+.accordion-item summary:hover,
+.challenge-accordion summary:hover {
     background-color: rgba(52, 152, 219, 0.08);
 }
 
-.accordion-item[open] summary {
+.accordion-item[open] summary,
+.challenge-accordion[open] summary {
     background-color: rgba(52, 152, 219, 0.12);
     border-bottom: 1px solid var(--border-subtle);
 }
@@ -407,12 +497,14 @@ h2 {
     transition: transform 0.25s ease, color 0.25s ease;
 }
 
-.accordion-item[open] .accordion-arrow {
+.accordion-item[open] .accordion-arrow,
+.challenge-accordion[open] .accordion-arrow {
     transform: rotate(180deg);
     color: var(--color-white);
 }
 
-.accordion-content {
+.accordion-item .accordion-content,
+.challenge-accordion .accordion-content {
     padding: 18px 22px 20px;
     background-color: rgba(13, 19, 33, 0.45);
     color: var(--color-text-light);
@@ -421,11 +513,13 @@ h2 {
     text-align: left;
 }
 
-.accordion-content p + p {
+.accordion-item .accordion-content p + p,
+.challenge-accordion .accordion-content p + p {
     margin-top: 10px;
 }
 
-.accordion-content strong {
+.accordion-item .accordion-content strong,
+.challenge-accordion .accordion-content strong {
     color: var(--color-white);
     font-weight: 600;
 }
@@ -586,11 +680,40 @@ h2 {
     font-size: 0.85rem;
 }
 
+.back-to-top {
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    z-index: 900;
+    width: 46px;
+    height: 46px;
+    border: 0;
+    border-radius: 50%;
+    background: var(--color-blue-primary);
+    color: var(--color-dark);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.35);
+    cursor: pointer;
+    opacity: 0;
+    transform: translateY(12px);
+    pointer-events: none;
+    transition: 0.25s ease;
+}
+
+.back-to-top.visible {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+}
+
 /* ------------------------------------------------------------------- */
 /* RESPONSIVE BREAKPOINTS (Shared) */
 /* ------------------------------------------------------------------- */
 
 @media (max-width: 992px) {
+    :root {
+        --spacing-section: 60px;
+    }
+
     .main-header {
         flex-wrap: wrap;
     }
@@ -609,10 +732,6 @@ h2 {
         gap: 18px;
     }
 
-    .rainbow-line {
-        position: static;
-    }
-
     .footer-grid {
         grid-template-columns: repeat(2, 1fr);
     }
@@ -621,9 +740,27 @@ h2 {
         flex-direction: column;
         text-align: center;
     }
+
+    .menu-toggle {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .main-nav {
+        display: none;
+    }
+
+    .main-nav.open {
+        display: block;
+    }
 }
 
 @media (max-width: 600px) {
+    :root {
+        --spacing-section: 40px;
+    }
+
     .top-bar {
         flex-direction: column;
         text-align: center;
@@ -652,12 +789,14 @@ h2 {
         grid-template-columns: 1fr;
     }
 
-    .accordion-item summary {
+    .accordion-item summary,
+    .challenge-accordion summary {
         padding: 15px 16px;
         font-size: 0.98rem;
     }
 
-    .accordion-content {
+    .accordion-item .accordion-content,
+    .challenge-accordion .accordion-content {
         padding: 15px 16px;
     }
 }

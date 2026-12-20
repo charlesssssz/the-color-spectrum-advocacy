@@ -8,6 +8,8 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="../css/shared.css">
     <link rel="stylesheet" href="../css/voters-education.css">
+    <link rel="stylesheet" href="../css/navigation.css">
+    <link rel="stylesheet" href="../css/page-headers.css">
 </head>
 
 <body>
@@ -40,7 +42,7 @@
                 <li><a href="index.html" class="nav-link">Home</a></li>
                 <li><a href="about-us.html" class="nav-link">About Us</a></li>
                 <li><a href="youth-empowerment.html" class="nav-link">Empowerment</a></li>
-                <li><a href="voters-education.html" class="nav-link current-page">Education</a></li>
+                <li><a href="voters-education.html" class="nav-link current-page" aria-current="page">Education</a></li>
                 <li><a href="join-us.html" class="nav-link">Join Us</a></li>
             </ul>
         </nav>
@@ -49,9 +51,22 @@
             <a href="tel:+639272524247" class="phone-link"><i class="fas fa-phone"></i> +63 927 252 4247</a>
             <a href="join-us.html" class="btn btn-primary get-quote-btn">Get Involved</a>
             <button class="search-btn" aria-label="Search website"><i class="fas fa-search"></i></button>
+            <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
         </div>
     </header>
-    <div class="rainbow-line"></div>
+    <div class="search-overlay" aria-hidden="true">
+        <button class="search-close" aria-label="Close search"><i class="fas fa-times"></i></button>
+        <div class="search-box">
+            <label for="site-search">Search The Color Spectrum</label>
+            <div class="search-input-wrap">
+                <i class="fas fa-search"></i>
+                <input id="site-search" type="search" placeholder="Try “voter education” or “join us”" autocomplete="off">
+            </div>
+            <div class="search-results" aria-live="polite"></div>
+        </div>
+    </div>
 
     <section class="hero-intro">
         <div class="container text-center">
@@ -74,41 +89,48 @@
                 <p>Core principles of democratic participation and voter eligibility in the Philippines.</p>
             </div>
 
-            <div class="card-container">
-                <div class="info-card">
-                    <div class="info-card-header">
-                        <span class="card-icon-badge"><i class="fas fa-book-open"></i></span>
-                        <h3>What is Voters' Education?</h3>
-                    </div>
-                    <p>Voters' education goes beyond knowing how to shade a ballot. It equips you with the knowledge, skills, and ethical perspective to participate responsibly in elections.</p>
-                    <ul class="card-list">
-                        <li>Promotes an issue-based vote over a personality-based one.</li>
-                        <li>Strengthens the constitutional basis of democratic participation.</li>
-                    </ul>
-                </div>
+            <div class="education-foundation">
+                <figure class="education-foundation-figure">
+                    <img src="../assets/images/content/accessible-education.jpg" alt="Young people gathered at a rally supporting accessible education">
+                    <figcaption>Clear, accessible information helps young voters make informed choices.</figcaption>
+                </figure>
 
-                <div class="info-card">
-                    <div class="info-card-header">
-                        <span class="card-icon-badge"><i class="fas fa-scale-balanced"></i></span>
-                        <h3>Why Voters' Education Matters</h3>
-                    </div>
-                    <p>An informed electorate is the foundation of a resilient democracy, especially against patronage politics and electoral fraud.</p>
-                    <ul class="card-list">
-                        <li><strong>Accountability:</strong> Helps voters hold officials accountable for their platforms and track record.</li>
-                        <li><strong>Resilience:</strong> Limits the influence of vote-buying and reduces the impact of misinformation.</li>
-                    </ul>
-                </div>
+                <div class="education-foundation-copy">
+                    <article class="education-topic">
+                        <span class="education-topic-number">01</span>
+                        <div>
+                            <h3>What is Voters' Education?</h3>
+                            <p>Voters' education goes beyond knowing how to shade a ballot. It equips you with the knowledge, skills, and ethical perspective to participate responsibly in elections.</p>
+                            <ul>
+                                <li>Promotes an issue-based vote over a personality-based one.</li>
+                                <li>Strengthens the constitutional basis of democratic participation.</li>
+                            </ul>
+                        </div>
+                    </article>
 
-                <div class="info-card">
-                    <div class="info-card-header">
-                        <span class="card-icon-badge"><i class="fas fa-id-card"></i></span>
-                        <h3>Qualifications &amp; Rules</h3>
-                    </div>
-                    <p>To vote, you must be a Filipino citizen, at least 18 years old by Election Day, and meet residency rules (1 year in the Philippines, 6 months in your locality).</p>
-                    <ul class="card-list">
-                        <li><strong>Disqualification:</strong> Final judgment of imprisonment of one year or more, or disloyalty to the government.</li>
-                        <li><strong>Deactivation:</strong> Failing to vote in two (2) successive regular elections deactivates your registration.</li>
-                    </ul>
+                    <article class="education-topic">
+                        <span class="education-topic-number">02</span>
+                        <div>
+                            <h3>Why It Matters</h3>
+                            <p>An informed electorate is the foundation of a resilient democracy, especially against patronage politics and electoral fraud.</p>
+                            <ul>
+                                <li><strong>Accountability:</strong> Helps voters hold officials accountable for their platforms and track record.</li>
+                                <li><strong>Resilience:</strong> Limits the influence of vote-buying and reduces the impact of misinformation.</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="education-topic">
+                        <span class="education-topic-number">03</span>
+                        <div>
+                            <h3>Qualifications &amp; Rules</h3>
+                            <p>To vote, you must be a Filipino citizen, at least 18 years old by Election Day, and meet residency rules (1 year in the Philippines, 6 months in your locality).</p>
+                            <ul>
+                                <li><strong>Disqualification:</strong> Final judgment of imprisonment of one year or more, or disloyalty to the government.</li>
+                                <li><strong>Deactivation:</strong> Failing to vote in two (2) successive regular elections deactivates your registration.</li>
+                            </ul>
+                        </div>
+                    </article>
                 </div>
             </div>
         </div>
@@ -122,45 +144,45 @@
                 <p>Steps to ensure your registration is active and your candidate choices are well-researched.</p>
             </div>
 
-            <div class="card-container">
+            <div class="preparation-list">
                 <div class="info-card">
-                    <div class="info-card-header">
-                        <span class="card-icon-badge"><i class="fas fa-map-pin"></i></span>
+                    <span class="preparation-number">01</span>
+                    <div>
                         <h3>Voter Registration Process</h3>
+                        <p>Registration is managed by COMELEC's Election Registration Board (ERB). Standard steps include:</p>
+                        <ul class="card-list">
+                            <li><strong>Application:</strong> Visit your local COMELEC office or satellite site and submit the CEF-1 form with a valid ID.</li>
+                            <li><strong>Biometrics:</strong> Complete the capture of your photo, fingerprints, and signature.</li>
+                            <li><strong>Receipt:</strong> Keep your Acknowledgement Receipt as proof of filing.</li>
+                        </ul>
                     </div>
-                    <p>Registration is managed by COMELEC's Election Registration Board (ERB). Standard steps include:</p>
-                    <ul class="card-list">
-                        <li><strong>Application:</strong> Visit your local COMELEC office or satellite site and submit the CEF-1 form with a valid ID.</li>
-                        <li><strong>Biometrics:</strong> Complete the capture of your photo, fingerprints, and signature.</li>
-                        <li><strong>Receipt:</strong> Keep your Acknowledgement Receipt as proof of filing.</li>
-                    </ul>
                 </div>
 
                 <div class="info-card">
-                    <div class="info-card-header">
-                        <span class="card-icon-badge"><i class="fas fa-fingerprint"></i></span>
+                    <span class="preparation-number">02</span>
+                    <div>
                         <h3>Mandatory Biometrics &amp; AES</h3>
+                        <p>Biometrics protect the integrity of the Automated Election System (AES) under RA 10367 by verifying every voter's identity.</p>
+                        <ul class="card-list">
+                            <li><strong>"No Bio, No Vote":</strong> Records lacking biometrics are deactivated and cannot be used to cast a ballot.</li>
+                            <li><strong>COMELEC Mandate:</strong> COMELEC is the independent constitutional body administering Philippine election laws.</li>
+                        </ul>
                     </div>
-                    <p>Biometrics protect the integrity of the Automated Election System (AES) under RA 10367 by verifying every voter's identity.</p>
-                    <ul class="card-list">
-                        <li><strong>"No Bio, No Vote":</strong> Records lacking biometrics are deactivated and cannot be used to cast a ballot.</li>
-                        <li><strong>COMELEC Mandate:</strong> COMELEC is the independent constitutional body administering Philippine election laws.</li>
-                    </ul>
                 </div>
 
                 <div class="info-card">
-                    <div class="info-card-header">
-                        <span class="card-icon-badge"><i class="fas fa-magnifying-glass"></i></span>
+                    <span class="preparation-number">03</span>
+                    <div>
                         <h3>SMART Candidate Review</h3>
+                        <p>Evaluate candidates through an issue-based lens using five practical criteria:</p>
+                        <ul class="card-list">
+                            <li><strong>S — Service-oriented:</strong> Proven commitment to the public interest.</li>
+                            <li><strong>M — Moral Integrity:</strong> Ethical standing and compliance (e.g., SALN).</li>
+                            <li><strong>A — Achievements:</strong> Verifiable track record and competence.</li>
+                            <li><strong>R — Realistic Platforms:</strong> Practical, feasible solutions to real problems.</li>
+                            <li><strong>T — Transparency:</strong> Openness regarding public funds and decisions.</li>
+                        </ul>
                     </div>
-                    <p>Evaluate candidates through an issue-based lens using five practical criteria:</p>
-                    <ul class="card-list">
-                        <li><strong>S — Service-oriented:</strong> Proven commitment to the public interest.</li>
-                        <li><strong>M — Moral Integrity:</strong> Ethical standing and compliance (e.g., SALN).</li>
-                        <li><strong>A — Achievements:</strong> Verifiable track record and competence.</li>
-                        <li><strong>R — Realistic Platforms:</strong> Practical, feasible solutions to real problems.</li>
-                        <li><strong>T — Transparency:</strong> Openness regarding public funds and decisions.</li>
-                    </ul>
                 </div>
             </div>
         </div>
@@ -465,6 +487,8 @@
             <p>&copy; 2025 The Color Spectrum: Empowering the Youth to Light the Way. All Rights Reserved.</p>
         </div>
     </footer>
+    <button class="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+    <script src="../js/main.js" defer></script>
 </body>
 
 </html>

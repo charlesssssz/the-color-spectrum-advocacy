@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="../css/shared.css">
     <link rel="stylesheet" href="../css/index.css">
+    <link rel="stylesheet" href="../css/navigation.css">
 </head>
 
 <body>
@@ -44,7 +45,7 @@
 
         <nav class="main-nav" aria-label="Main Website Navigation">
             <ul>
-                <li><a href="index.html" class="nav-link current-page">Home</a></li>
+                <li><a href="index.html" class="nav-link current-page" aria-current="page">Home</a></li>
                 <li><a href="about-us.html" class="nav-link">About Us</a></li>
                 <li><a href="youth-empowerment.html" class="nav-link">Empowerment</a></li>
                 <li><a href="voters-education.html" class="nav-link">Education</a></li>
@@ -56,9 +57,23 @@
             <a href="tel:+639272524247" class="phone-link"><i class="fas fa-phone"></i> +63 927 252 4247</a>
             <a href="join-us.html" class="btn btn-primary get-quote-btn">Get Involved</a>
             <button class="search-btn" aria-label="Search website"><i class="fas fa-search"></i></button>
+            <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
         </div>
     </header>
-    <div class="rainbow-line"></div>
+
+    <div class="search-overlay" aria-hidden="true">
+        <button class="search-close" aria-label="Close search"><i class="fas fa-times"></i></button>
+        <div class="search-box">
+            <label for="site-search">Search The Color Spectrum</label>
+            <div class="search-input-wrap">
+                <i class="fas fa-search"></i>
+                <input id="site-search" type="search" placeholder="Try “voter education” or “join us”" autocomplete="off">
+            </div>
+            <div class="search-results" aria-live="polite"></div>
+        </div>
+    </div>
 
     <section class="hero-section">
         <div class="hero-content">
@@ -114,22 +129,22 @@
             <div class="stats-grid">
                 <div class="stat-item">
                     <i class="fas fa-users icon-large"></i>
-                    <p class="stat-number">60%</p>
+                    <p class="stat-number" data-counter="60" data-suffix="%">60%</p>
                     <p class="stat-description">Share of 2025 voters who are Millennials &amp; Gen Z</p>
                 </div>
                 <div class="stat-item">
                     <i class="fas fa-user-friends icon-large"></i>
-                    <p class="stat-number">47.8M</p>
+                    <p class="stat-number" data-counter="47.8" data-suffix="M" data-decimals="1">47.8M</p>
                     <p class="stat-description">Young Voters Nationwide (Millennials + Gen Z)</p>
                 </div>
                 <div class="stat-item">
                     <i class="fas fa-id-card icon-large"></i>
-                    <p class="stat-number">69M</p>
+                    <p class="stat-number" data-counter="69" data-suffix="M">69M</p>
                     <p class="stat-description">Registered voters nationwide (2025)</p>
                 </div>
                 <div class="stat-item">
                     <i class="fas fa-check-circle icon-large"></i>
-                    <p class="stat-number">81.65%</p>
+                    <p class="stat-number" data-counter="81.65" data-suffix="%" data-decimals="2">81.65%</p>
                     <p class="stat-description">Midterm election voter turnout (2025)</p>
                 </div>
                 <div class="stat-item">
@@ -401,6 +416,8 @@
             <p>&copy; 2025 The Color Spectrum: Empowering the Youth to Light the Way. All Rights Reserved.</p>
         </div>
     </footer>
+    <button class="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+    <script src="../js/main.js" defer></script>
 </body>
 
 </html>
